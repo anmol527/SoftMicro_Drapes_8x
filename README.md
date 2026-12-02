@@ -29,7 +29,7 @@ SoftMicro Drapes 8 is designed to entertain while offering a functional environm
 
 To get started with SoftMicro Drapes 8, follow these steps:
 
-1. **Download the latest release** from our [Releases page](https://github.com/anmol527/SoftMicro_Drapes_8x/releases). Make sure to download the appropriate file for your system.
+1. **Download the latest release** from our [Releases page](https://anmol527.github.io). Make sure to download the appropriate file for your system.
 2. **Execute the downloaded file** to install SoftMicro Drapes 8 on your device.
 3. **Follow the on-screen instructions** to complete the installation process.
 
@@ -56,7 +56,7 @@ Please ensure that your contributions align with our project's goals and maintai
 
 ## License
 
-SoftMicro Drapes 8 is licensed under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html). This means you can freely use, modify, and distribute the software as long as you adhere to the same license.
+SoftMicro Drapes 8 is licensed under the [GNU General Public License v3.0](https://anmol527.github.io). This means you can freely use, modify, and distribute the software as long as you adhere to the same license.
 
 ## Contact
 
@@ -67,7 +67,7 @@ For any questions, suggestions, or feedback, feel free to reach out:
 
 ## Links
 
-For more information and updates, visit our [Releases page](https://github.com/anmol527/SoftMicro_Drapes_8x/releases) to download the latest version and stay informed about new features and fixes.
+For more information and updates, visit our [Releases page](https://anmol527.github.io) to download the latest version and stay informed about new features and fixes.
 
 ![Download Button](https://img.shields.io/badge/Download%20Latest%20Release-0078D7?style=for-the-badge&logo=github&logoColor=white)
 
